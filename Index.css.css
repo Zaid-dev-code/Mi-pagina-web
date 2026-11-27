@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+header {
+  background-color: black;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  margin: 0;
+  width: 100%;
+  z-index: 1000;
+}
+body {
+    background-color: rgb(2, 255, 196);
+    padding-top: 100px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: auto;
+
+}
+nav img{
+    width: 100px;
+}
+nav  div {
+    display: flex;
+    justify-content: space-between;
+    align-content: end;
+    column-gap: 30px;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+.content-box, 
+.aficions {
+    display: flex;
+    max-width: 1200px;
+    padding: 20px;
+     
+}
+.intereses {
+    display: flex;
+    position: relative;
+    align-content: baseline;
+    height: 60px;
+    width: 60px;
+    column-gap: 30px;
+}
+
+.Redes img {
+    height: 60px;
+    width: 60px;
+    background-color:  rgb(2, 255, 196);
+}
